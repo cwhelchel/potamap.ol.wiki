@@ -24,3 +24,5 @@ The site now allows users to input saved waypoints, useful for defining operatin
 <img width="316" height="188" alt="image" src="https://github.com/user-attachments/assets/159fd971-dc4d-4588-b985-28477fbe209c" />
 
 And then you can left click on the map to add a new waypoint or edit an existing waypoint's name. You can right click to delete the waypoint. On mobile devices, a long press and hold will right click, deleting the waypoint.
+
+In the 'Upload KML' dropdown menu you can download the KML file for your saved waypoints. You can use this to keep them forever or load them back into your Google My Maps to add to your route planning, Google Earth, or Google Maps on your phone.
