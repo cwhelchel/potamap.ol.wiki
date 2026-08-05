@@ -1,6 +1,6 @@
 # URL Query Parameters
 
-POTAMAP supports query parameters appended that are appended to he website's URL. This page will document supported query parameters.
+POTAMAP supports query parameters appended to he website's URL. This page will document supported query parameters.
 
 ## Navigate directly to a state from a link
 
